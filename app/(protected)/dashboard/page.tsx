@@ -8,7 +8,7 @@ export default async function DashboardPage() {
 
   return (
     <main className="min-h-screen bg-amber-50">
-      {/* Header */}
+    
       <nav className="flex items-center justify-between px-8 py-4 bg-white shadow-sm">
         <Link href="/" className="text-xl font-bold text-amber-700">🍽️ Le Gourmet</Link>
         <div className="flex items-center gap-4">
@@ -19,7 +19,7 @@ export default async function DashboardPage() {
         </div>
       </nav>
 
-      {/* Contenu */}
+      
       <div className="max-w-4xl mx-auto py-12 px-4">
         <h1 className="text-3xl font-bold text-gray-800 mb-2">
           Mon espace client
@@ -84,48 +84,48 @@ export default async function DashboardPage() {
               {
                 name: "Ndolé Spécial",
                 description: "Épices et saveurs locales.",
-                image: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&h=600&fit=crop",
+                image: "https://upload.wikimedia.org/wikipedia/commons/9/91/Ndol%C3%A8_%C3%A0_la_viande%2C_morue_et_crevettes.jpg"
               },
               {
                 name: "Tilapia Grillé",
                 description: "Fraîcheur du lac dans votre assiette.",
-                image: "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&h=600&fit=crop",
+                image: "https://img.freepik.com/premium-photo/spicy-grilled-tilapia-with-banku-isolated-transparent-background_787273-46906.jpg?w=360"
               },
               {
                 name: "Achard de Légumes",
                 description: "Accompagnement acidulé et relevé.",
-                image: "https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?w=800&h=600&fit=crop",
+                image: "https://img.cuisineactuelle.fr/660x495/2018/09/25/i17223-achards-de-legumes.jpg "
               },
               {
                 name: "Brochettes Maison",
                 description: "Viande tendre et grillée.",
-                image: "https://images.unsplash.com/photo-1495195134817-aeb325a55b65?w=800&h=600&fit=crop",
+                image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgY9Gzh53EF2XzhZH1KA7w5ls0bNePz57G4A&s"
               },
               {
-                name: "Poisson Braisé",
-                description: "Saveurs fumées et légumes.",
-                image: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&h=600&fit=crop",
+                name: "taro",
+                description: "Racine douce et nourrissante.",
+                image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR44Z5VqLAsmClf0kGjeKp5vacvM_Y_shLIQA&s"
               },
               {
                 name: "Pâté Chaud",
                 description: "Snack chaud et croustillant.",
-                image: "https://images.unsplash.com/photo-1608478751439-13ae53d4de33?w=800&h=600&fit=crop",
+                image: "https://www.lesepicesrient.fr/wp-content/uploads/2011/02/pate-croute3.jpg"
               },
               {
                 name: "Salade César",
                 description: "Fraîcheur légère et gourmande.",
-                image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&h=600&fit=crop",
+                image: "https://images.ctfassets.net/1p5r6txvlxu4/5BoMaZHe0FFFqrZjUEhRih/ea104cc4f7442fa88e049e7cc0b48711/AdobeStock_157570276-2.jpeg?w=768&h=541&fm=webp&q=100&fit=fill&f=center"
               },
               {
                 name: "Pizza Margherita",
                 description: "Tomate, mozzarella, basilic.",
-                image: "https://images.unsplash.com/photo-1548365328-2f06636f59c3?w=800&h=600&fit=crop",
+                image: "https://img.cuisineaz.com/660x495/2013/12/20/i18445-margherite.jpeg"
               },
               {
                 name: "Burger Gourmet",
                 description: "Un incontournable modernisé.",
-                image: "https://images.unsplash.com/photo-1550547660-d9450f859349?w=800&h=600&fit=crop",
-              },
+                image: "https://thumbs.dreamstime.com/b/cuisine-moderne-et-classique-hamburger-frites-gourmet-concept-burger-diner-fare-torse-d%C3%A9licieux-%C3%A9l%C3%A9vation-restauration-rapide-314695292.jpg"
+              }
             ].map((item) => (
               <div key={item.name} className="rounded-3xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-md transition">
                 <div className="relative h-52 w-full">

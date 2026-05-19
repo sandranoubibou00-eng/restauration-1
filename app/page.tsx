@@ -5,14 +5,17 @@ import Image from "next/image";
 import { UserButton, useUser } from "@clerk/nextjs";
 import { menu } from "../lib/menu";
 
+
 export default function HomePage() {
   const { isSignedIn } = useUser();
   return (
     <main className="min-h-screen bg-amber-50">
-      {/* Navbar */}
+      
       <nav className="flex items-center justify-between px-8 py-4 bg-white shadow-sm">
-        <h1 className="text-2xl font-bold text-amber-700">🍽️ Le Gourmet</h1>
+        <Link href="/" className="text-xl font-bold text-amber-700">🍽️ Le Gourmet</Link>
+        <h1 className="text-2xl font-bold text-amber-700"></h1>
         <div className="flex gap-4 items-center">
+          
           {!isSignedIn && (
             <>
               <Link href="/sign-in" className="text-amber-700 font-medium hover:underline">
@@ -37,7 +40,7 @@ export default function HomePage() {
         </div>
       </nav>
 
-      {/* Hero */}
+      
       <section className="flex flex-col items-center justify-center text-center py-24 px-4">
         <h2 className="text-5xl font-extrabold text-amber-800 mb-4">
           Une expérience culinaire unique
@@ -61,7 +64,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Menu section */}
+      
       <section id="menu" className="py-16 px-8 bg-white">
         <h3 className="text-3xl font-bold text-center text-amber-800 mb-10">Notre Menu</h3>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
@@ -89,9 +92,9 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="text-center py-8 text-gray-500 text-sm bg-amber-50">
-        © 2026 Le Gourmet — Douala, Cameroun
+      
+      <footer className="text-center py-8 text-gray-700 text-sm  bg-black-50">
+        © 2026 Le Najo— Douala, Cameroun
       </footer>
     </main>
   );
