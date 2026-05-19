@@ -94,7 +94,7 @@ export default function HomePage() {
 
       
       <footer className="text-center py-8 text-gray-700 text-sm  bg-black-50">
-        © 2026 Le Najo— Douala, Cameroun
+        © 2026 Le Gourmet — Douala, Cameroun
       </footer>
     </main>
   );
